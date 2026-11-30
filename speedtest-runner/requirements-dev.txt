@@ -431,9 +431,9 @@ coverage==7.17.0 ; python_full_version >= '3.11' \
     --hash=sha256:f8bc2cd4c6aa58be1ca243fb8cddb6c3c42031fe4403991ad9cf2b3baed03d9f \
     --hash=sha256:fb5745048ee20f796b0e3ab61831049e749acff188563e2af32f58ede957ac1b
     # via pytest-cov
-croniter==6.0.0 \
-    --hash=sha256:2f878c3856f17896979b2a4379ba1f09c83e374931ea15cc835c5dd2eee9b368 \
-    --hash=sha256:37c504b313956114a983ece2c2b07790b1f1094fe9d81cc94739214748255577
+croniter==7.0.0 \
+    --hash=sha256:92090bce3cef195a037a46b78430c4cdd6250e90671d9d7dcd9e486147daaca4 \
+    --hash=sha256:a0b2568303c774f6a4ea2d4ce2e72b1ee911029c7070d64a1befe05cdb107f5a
     # via
     #   -c requirements.txt
     #   -r requirements.in
@@ -596,7 +596,6 @@ pytz==2026.5 \
     --hash=sha256:fa23724b9c486543b9ff54a327ee7569ac83ade54bb9afd0fc18676620401c86
     # via
     #   -c requirements.txt
-    #   croniter
     #   influxdb
 pyyaml==6.0.4 \
     --hash=sha256:070c22b6f490d6cc30912be9fb9ab1af9c752769b39b53616f6510c3f038ee6a \
